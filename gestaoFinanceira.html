@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Transações</title>
+</head>
+<body>
+    <h1>Gestão de Transações</h1>
+
+    <div>
+        <label>Descrição:</label><br>
+        <input type="text" id="descricao">
+    </div>
+    <div>
+        <label>Valor:</label><br>
+        <input type="number" id="valor">
+    </div>
+    <div>
+        <label>Tipo:</label><br>
+        <select id="tipo">
+            <option value="">Selecione</option>
+            <option value="Receita">Receita</option>
+            <option value="Despesa">Despesa</option>
+        </select>
+    </div>
+    <div>
+        <label>Data:</label><br>
+        <input type="date" id="data">
+    </div>
+    <button onclick="adicionarTransacao()">Adicionar Transação</button>
+
+    <h2>Lista de Transações</h2>
+    <table border="1" width="100%">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Descrição</th>
+                <th>Valor</th>
+                <th>Tipo</th>
+                <th>Data</th>
+                <th>Ação</th>
+            </tr>
+        </thead>
+        <tbody id="tabela">
+            <tr><td colspan="6">Nenhuma transação</td></tr>
+        </tbody>
+    </table>
+
+    <script src="js.js"></script>
+</body>
+</html>
